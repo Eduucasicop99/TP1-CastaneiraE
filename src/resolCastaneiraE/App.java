@@ -9,9 +9,9 @@ public class App {
 
         switch (ejercicio) {
             case 1:
-                // Ejercicio1.ejecutar();
-                Ejercicio1 ej1 = new Ejercicio1();
-                ej1.ejecutar();
+                Ejercicio1.ejecutar();
+                // Ejercicio1 ej1 = new Ejercicio1();
+                // ej1.ejecutar();
                 break;
             default:
                 System.out.println("Ejercicio no válido. Por favor, seleccione un número entre 1 y 14.");
